@@ -1,0 +1,47 @@
+* {
+    font-family: sans-serif;
+    color: white;
+}
+
+.correctChoice {
+    border-color: green;
+    color: green;
+}
+
+body {
+    background-color: #252525;
+}
+
+button {
+    color: black;
+    border-radius: 1rem;
+}
+
+.selected {
+    border-color: black;
+    background-color: hsla(240, 100%, 27%, 0.5);
+    color: blue;
+    border-radius: 1rem;
+}
+
+#card {
+    display: flex;
+    flex-direction: column;
+    background-color: hsla(100, 100, 100, 0.25);
+    border-radius: 5px;
+    border: 2px solid white;
+    padding: 15px;
+}
+
+#options {
+    display:flex;
+    flex-direction: column;
+    max-width: 27%;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.quizNavigation {
+    display: flex;
+    flex-direction: row;
+}
