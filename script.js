@@ -252,7 +252,7 @@ function finishQuiz() {
 
     // Create completion heading.
     const heading = document.createElement("h2");
-    heading.textContent = "Exam Completed!";
+    heading.textContent = "Exam Complete";
 
     // Create score display.
     const scoreDisplay = document.createElement("p");
@@ -272,12 +272,7 @@ function finishQuiz() {
     restartButton.addEventListener("click", restartQuiz);
 
     // Add completion elements to the card.
-    card.append(
-        heading,
-        scoreDisplay,
-        percentageDisplay,
-        restartButton
-    );
+    card.append(heading, scoreDisplay, percentageDisplay, restartButton);
 
 }
 
